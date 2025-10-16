@@ -1,0 +1,47 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin:0px;
+}
+.containter
+{
+    /* border: 1px solid; */
+    width: 800px;
+    height: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    /* padding: 20px; */
+}
+.child{
+    /* border: 1px solid; */
+    height: 100px;
+    width: 100px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child:nth-child(16n+1),
+.child:nth-child(16n+3),
+.child:nth-child(16n+5),
+.child:nth-child(16n+7),
+.child:nth-child(16n+10),
+.child:nth-child(16n+12),
+.child:nth-child(16n+14),
+.child:nth-child(16n+16) {
+    background-color: rgb(240,240,200);
+}
+.child:nth-child(16n+2),
+.child:nth-child(16n+4),
+.child:nth-child(16n+6),
+.child:nth-child(16n+8),
+.child:nth-child(16n+9),
+.child:nth-child(16n+11),
+.child:nth-child(16n+13),
+.child:nth-child(16n+15) {
+    background-color: rgb(118,150,86);
+}
